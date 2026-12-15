@@ -79,7 +79,7 @@ const ELEMENT_SCALE_MIN = 50;
 const ELEMENT_SCALE_MAX = 250;
 const ELEMENT_SCALE_STEP = 5;
 const REPO_URL = 'https://github.com/POLYTROPO-ES/meetburner';
-const RELEASES_URL = 'https://github.com/POLYTROPO-ES/meetburner/releases';
+const RELEASES_URL = 'https://github.com/POLYTROPO-ES/meetburner/releases/latest';
 const SIGNING_POLICY_URL = 'https://github.com/POLYTROPO-ES/meetburner/blob/main/docs/code-signing-policy.md';
 const PRIVACY_URL = 'https://meetburner.com/privacy';
 
@@ -271,6 +271,26 @@ export function Setup() {
             ))}
           </select>
         </label>
+        {!isTauri() && (
+          <a className="header-download" href={RELEASES_URL} target="_blank" rel="noreferrer">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width={16}
+              height={16}
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={2}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M12 3v12" />
+              <path d="m7 10 5 5 5-5" />
+              <path d="M4 19h16" />
+            </svg>
+            {t(lang, 'downloads')}
+          </a>
+        )}
       </header>
 
       <div

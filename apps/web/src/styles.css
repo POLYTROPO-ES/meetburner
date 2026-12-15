@@ -62,6 +62,13 @@ label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.9rem; c
 .app-header h1 { font-size: 1.05rem; }
 .app-header .tagline { font-size: 0.75rem; }
 .app-header .language { flex-direction: row; align-items: center; gap: 0.35rem; margin-left: auto; }
+.header-download {
+  display: inline-flex; align-items: center; gap: 0.35rem; flex: none; padding: 0.3rem 0.65rem;
+  border: 1px solid var(--accent); border-radius: 8px; background: var(--accent); color: #fff;
+  font-size: 0.8rem; font-weight: 600; text-decoration: none; white-space: nowrap;
+}
+.header-download svg { flex: none; }
+.header-download:hover, .header-download:focus-visible { color: #fff; filter: brightness(1.1); }
 .header-chips { display: flex; gap: 0.4rem; flex-wrap: wrap; }
 .chip { font-size: 0.75rem; padding: 0.2rem 0.55rem; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); white-space: nowrap; }
 .workspace { display: grid; min-height: 0; }
@@ -466,7 +473,7 @@ button.counter-stop:focus-visible {
 /* 360 px phones: the editor folds its rows (container queries above); the header wraps. */
 @media (max-width: 480px) {
   .setup { padding: 1rem; gap: 1.25rem; }
-  .app-header { flex-wrap: wrap; }
+  .app-header { flex-wrap: wrap; row-gap: 0.4rem; }
   .header-chips { order: 3; width: 100%; }
   /* Actions are easier to hit when they span the screen. */
   .app-footer .row > button { flex: 1 1 100%; }
