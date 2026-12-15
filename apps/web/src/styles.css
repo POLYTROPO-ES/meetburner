@@ -100,6 +100,8 @@ label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.9rem; c
 }
 .app-footer button { padding: 0.35rem 0.85rem; }
 .app-footer .row { margin-left: auto; }
+/* The hint sits beside the Start button, not as a loose line above the actions. */
+.app-footer .row > .muted { margin: 0; }
 .app-footer a { color: var(--muted); }
 /* Web only: links and the signing note stay small, left of the actions. */
 .footer-links { order: -1; font-size: 0.72rem; line-height: 1.3; }
