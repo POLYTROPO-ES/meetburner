@@ -825,10 +825,10 @@ export function Setup() {
       </div>
 
       <footer className="app-footer">
-        {meeting.participants.length === 0 && (
-          <p className="muted">{t(lang, 'noParticipants')}</p>
-        )}
         <div className="row">
+          {meeting.participants.length === 0 && (
+            <p className="muted">{t(lang, 'noParticipants')}</p>
+          )}
           <button type="button" className="primary" disabled={meeting.participants.length === 0} onClick={start}>
             {running ? t(lang, 'openCounter') : t(lang, 'start')}
           </button>
